@@ -21,16 +21,6 @@ I'm a Junior AI Developer specializing in conversational AI, RAG pipelines, and 
 I build AI systems for a maritime technology company, including conversational assistants, backend APIs, and document processing pipelines designed to handle messy, real-world inputs such as scanned PDFs, inconsistent formatting, and unstructured data.
 
 
-
-### Skills
-| Category | Stack |
-|---|---|
-| Generative AI & ML | LangChain, LangGraph, RAG, Azure AI Search, OpenAI API, Scikit-learn |
-| Programming & Databases | Python, FastAPI, SQLAlchemy, SQL, PostgreSQL, SQL Server, Weaviate |
-| Data Analysis & Visualization | Pandas, NumPy, Power BI, MS Excel, Seaborn, Matplotlib |
-| Tools & Platforms | Git, GitHub, Streamlit, Hugging Face, OCR, Codex, Docker |
-<br/>
-
 ### Links
 - GitHub: [@oneeka510-cmd](https://github.com/oneeka510-cmd)
 
