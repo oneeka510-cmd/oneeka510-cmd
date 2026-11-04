@@ -26,7 +26,7 @@ Currently working in the maritime technology domain, where I develop and integra
 - **Enterprise Conversational AI:** Built a production RAG-powered maritime assistant integrating enterprise knowledge retrieval, contextual conversations, and source-backed responses.
 - **Intelligent Document Automation:** Developed OCR/VLM-based pipelines to extract, analyze, and validate information from complex documents, including scanned PDFs and inconsistent formats.
 - **Backend Integration:** Developed FastAPI services and SQL database integrations to connect AI capabilities with existing enterprise applications.
-- **AI-Driven Analysis:** Built automated root-cause analysis workflows using LLMs and structured enterprise data to support faster defect investigation.
+- **AI-Driven Analysis:** Built automated root-cause analysis workflows using LLMs and structured data to support faster defect investigation.
 
 I enjoy turning emerging AI technologies into practical, scalable solutions that solve real-world business problems.
 
