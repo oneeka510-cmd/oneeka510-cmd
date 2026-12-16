@@ -16,7 +16,7 @@
 
 </div>
 
-Hi! I'm a **Junior AI Developer** focused on integrating AI into enterprise systems and transforming complex business workflows through intelligent automation.
+Hi! I'm an **AI Developer** focused on integrating AI into enterprise systems and transforming complex business workflows through intelligent automation.
 
 I build production-oriented AI solutions using **Python, FastAPI, LLMs, and cloud technologies**, with experience developing conversational AI systems, RAG pipelines, and intelligent document processing solutions.
 
